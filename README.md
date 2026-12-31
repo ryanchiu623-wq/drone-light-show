@@ -2,6 +2,8 @@
 
 用 3D 無人機燈光學陣列，也能把自己的影片變成無人機燈光秀。整個網頁只有一個檔案：`index.html`。
 
+**線上版：<https://ryanchiu623-wq.github.io/drone-light-show/>**
+
 ## 功能
 
 - **一維、二維、三維陣列**：用索引找到任何一台無人機，再用 Scratch 積木指揮燈光。
@@ -13,7 +15,7 @@
 
 ## 怎麼用
 
-1. 用 Chrome 或 Edge 打開 `index.html`。需要連上網路，因為 Three.js、Blockly 和字型是從網路載入的。
+1. 用 Chrome 或 Edge 打開線上版，或下載 `index.html` 直接打開。需要連上網路，因為 Three.js、Blockly 和字型是從網路載入的。
 2. 點上方的「影片」，再按「選擇影片檔」，選 MP4 或 WebM。
 3. 按右下角的齒輪選畫質。每秒格數低於 30 時，把畫質調低會比較順。
 
@@ -21,6 +23,6 @@
 
 ## 來源
 
-- 改作自 [ja5-collab/DJSH](https://github.com/ja5-collab/DJSH) 的 `Sky.html`，原頁面的權利屬於原作者。公開或轉載前，請先取得原作者同意。
+- 改作自 [ja5-collab/DJSH](https://github.com/ja5-collab/DJSH) 的 `Sky.html`，原頁面的權利屬於原作者，轉載或改作前請先取得同意。
 - 影片模式和示範動畫是後來新增的。
 - 使用的套件：[Three.js](https://threejs.org/) 0.147.0、[Blockly](https://developers.google.com/blockly) 10.4.3。
